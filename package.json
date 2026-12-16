@@ -1,5 +1,5 @@
 {
-  "name": "ds-harness-purge",
+  "name": "LM-harness-purge",
   "version": "1.1.71",
   "description": "私有维护副本，基于 YuJunZhiXue/dsh-purge",
   "type": "module",
@@ -54,9 +54,9 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Burning-Light/ds-harness-purge.git"
+    "url": "git+https://github.com/Burning-Light/LM-harness-purge.git"
   },
-  "homepage": "https://github.com/Burning-Light/ds-harness-purge#readme",
+  "homepage": "https://github.com/Burning-Light/LM-harness-purge#readme",
   "bugs": {
     "url": "https://github.com/YuJunZhiXue/dsh-purge/issues"
   },
