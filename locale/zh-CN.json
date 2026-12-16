@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LM-harness-purge",
+    "description": "基于 YuJunZhiXue/dsh-purge（上游 v1.1.71）的自维护副本。"
+  }
+}
