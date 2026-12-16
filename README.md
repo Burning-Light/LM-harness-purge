@@ -1,4 +1,4 @@
-# ds-harness-purge
+# LM-harness-purge
 
 本人自用的维护副本。基于上游项目 [YuJunZhiXue/dsh-purge](https://github.com/YuJunZhiXue/dsh-purge)，取自当时 GitHub `master` 快照；上游包版本：`1.1.71`（`package.json` version 为 `1.1.71`）。原作者与完整文档请见上游仓库，本仓库只记录个人改动，不作为独立发布。
 
@@ -16,7 +16,7 @@
    - 更新相关注释，说明旧字段/旧入口已失效及 `maxDepth: 1` 的运行时约束。
 
 3. `package.json` / `README.md`
-   - 仅把包名、仓库地址、主页与 README 标题改为 `ds-harness-purge`，用于 GitHub 自维护副本标识。
+   - 仅把包名、仓库地址、主页与 README 标题改为 `LM-harness-purge`，用于 GitHub 自维护副本标识。
    - 保留 `private: true`（仅阻止 npm publish，不影响仓库公开）。
 
 其余文件保持上游 `1.1.71` master 快照内容，包括 `lib/core.js`、`lib/index.js`、`client.js` 与主逻辑。
