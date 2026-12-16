@@ -1,7 +1,7 @@
 {
-  "name": "dsh-purge",
+  "name": "yg-harness-purge",
   "version": "1.1.71",
-  "description": "DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分",
+  "description": "私有维护副本，基于 YuJunZhiXue/dsh-purge",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
@@ -37,7 +37,6 @@
     "embed-prompt": "node scripts/embed-default-prompt.mjs",
     "build:client": "node scripts/build-client.mjs"
   },
-  "license": "MIT",
   "keywords": [
     "dsh",
     "dsh-plugin",
@@ -55,9 +54,9 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YuJunZhiXue/dsh-purge.git"
+    "url": "git+https://github.com/Burning-Light/yg-harness-purge.git"
   },
-  "homepage": "https://github.com/YuJunZhiXue/dsh-purge#readme",
+  "homepage": "https://github.com/Burning-Light/yg-harness-purge#readme",
   "bugs": {
     "url": "https://github.com/YuJunZhiXue/dsh-purge/issues"
   },
@@ -91,5 +90,6 @@
   "engines": {
     "node": ">=18"
   },
-  "dshTarget": "0.2.0-rc.2"
+  "dshTarget": "0.2.0-rc.2",
+  "private": true
 }
