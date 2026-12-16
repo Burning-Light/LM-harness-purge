@@ -20,3 +20,5 @@
    - 保留 `private: true`（仅阻止 npm publish，不影响仓库公开）。
 
 其余文件保持上游 `1.1.71` master 快照内容，包括 `lib/core.js`、`lib/index.js`、`client.js` 与主逻辑。
+
+> 注意：`package.json` 的 `name` 必须保持 `dsh-purge`，DSH 按此包名加载插件；仓库前缀 LM 仅用于 GitHub 命名，不能作为运行时包名。
